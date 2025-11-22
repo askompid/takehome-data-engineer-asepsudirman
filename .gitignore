@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg
+*.egg-info/
+dist/
+build/
+.env
+.venv/
+venv/
+ENV/
+
+# Data (jangan push)
+data/
+minio_data/
+*.parquet
+*.csv
+*.db
+*.sqlite
+*.log
+
+# n8n local files
+n8n/
+node_modules/
+
+# Docker
+docker-compose.override.yml
+.envrc
+.env
+
+# IDEs
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# OS trash
+.DS_Store
+Thumbs.db
+desktop.ini

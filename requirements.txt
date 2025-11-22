@@ -1,0 +1,7 @@
+requests
+pandas
+pyarrow
+fastparquet
+minio
+boto3
+python-dateutil
