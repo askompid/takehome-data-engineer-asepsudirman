@@ -17,17 +17,17 @@ Repo ini dirancang agar mudah dijalankan ulang, modular, dan mendemonstrasikan k
 
 takehome-data-engineer-asepsudirman/
 ├─ part1_scraper/
-│ ├─ scraper.py
-│ ├─ upload_to_minio.py
-│ ├─ upload_stream.py
-│ ├─ init.py
+│  ├─ scraper.py
+│  ├─ upload_to_minio.py
+│  ├─ upload_stream.py
+│  ├─ __init__.py
 │
 ├─ part2_design/
-│ ├─ ARCHITECTURE.md
-│ ├─ diagrams_ASCII.txt
+│  ├─ ARCHITECTURE.md
+│  ├─ diagrams_ASCII.txt
 │
 ├─ n8n/
-│ ├─ workflow_takehome.json
+│  ├─ workflow_takehome.json
 │
 ├─ docker-compose.yml
 ├─ requirements.txt
@@ -35,8 +35,6 @@ takehome-data-engineer-asepsudirman/
 ├─ Makefile
 ├─ README.md
 └─ .gitignore
-
-yaml
 
 ---
 
@@ -119,6 +117,6 @@ Lihat `RUNBOOK.md`.
 
 # 🧑‍💻 Author
 
-Asep Sudirman  
+**Asep Sudirman**  
 Data Engineer / IT Infrastructure  
 LinkedIn: https://linkedin.com/in/asepsudirman
